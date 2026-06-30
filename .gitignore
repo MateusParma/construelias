@@ -1,0 +1,10 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Ferramentas locais
+.claude/
+.vercel/
+
+# Dependências (caso venham a existir)
+node_modules/

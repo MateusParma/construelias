@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Elias Construção, Remodelação e Canalização — Construímos soluções, realizamos sonhos. Obras de construção civil, remodelações e serviços de canalização com qualidade e confiança." />
+  <meta name="theme-color" content="#0a1f44" />
+  <title>Elias · Construção · Remodelação · Canalização</title>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Elias — Construção, Remodelação & Canalização" />
+  <meta property="og:description" content="Construímos soluções, realizamos sonhos." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="brand" aria-label="Elias — página inicial">
+        <img src="assets/logo-mark.png" alt="Elias Construção" class="brand__logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+        <span class="brand__fallback" style="display:none">
+          <strong>ELIAS</strong><small>Construção</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#servicos" class="nav__link">Serviços</a>
+        <a href="#sobre" class="nav__link">Sobre</a>
+        <a href="#projetos" class="nav__link">Projetos</a>
+        <a href="#processo" class="nav__link">Processo</a>
+        <a href="#contacto" class="nav__link">Contacto</a>
+        <a href="#contacto" class="btn btn--sm btn--primary nav__cta">Orçamento Grátis</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+
+    <div class="container hero__content">
+      <p class="hero__eyebrow reveal">CONSTRUÇÃO · REMODELAÇÃO · CANALIZAÇÃO</p>
+      <h1 class="hero__title reveal">
+        Construímos soluções,<br />
+        <span class="grad-text">realizamos sonhos.</span>
+      </h1>
+      <p class="hero__subtitle reveal">
+        Da fundação ao acabamento. Obras de construção civil, remodelações completas
+        e serviços de canalização executados com rigor, qualidade e confiança.
+      </p>
+      <div class="hero__actions reveal">
+        <a href="#contacto" class="btn btn--primary btn--lg">Pedir Orçamento</a>
+        <a href="#servicos" class="btn btn--ghost btn--lg">Ver Serviços</a>
+      </div>
+
+      <div class="hero__stats reveal">
+        <div class="stat">
+          <span class="stat__num" data-count="150">0</span><span class="stat__plus">+</span>
+          <span class="stat__label">Obras concluídas</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="12">0</span><span class="stat__plus">+</span>
+          <span class="stat__label">Anos de experiência</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="100">0</span><span class="stat__plus">%</span>
+          <span class="stat__label">Clientes satisfeitos</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#servicos" class="hero__scroll" aria-label="Descer">
+      <span class="mouse"><span class="wheel"></span></span>
+    </a>
+  </section>
+
+  <!-- ===== TRUST BAR ===== -->
+  <div class="trustbar">
+    <div class="container trustbar__inner">
+      <span>✓ Orçamento gratuito</span>
+      <span>✓ Mão de obra qualificada</span>
+      <span>✓ Materiais de qualidade</span>
+      <span>✓ Cumprimento de prazos</span>
+    </div>
+  </div>
+
+  <!-- ===== SERVIÇOS ===== -->
+  <section class="section services" id="servicos">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__tag">O QUE FAZEMOS</span>
+        <h2 class="section__title">Serviços completos para a sua obra</h2>
+        <p class="section__lead">Uma equipa, todas as soluções. Acompanhamos o seu projeto do início ao fim.</p>
+      </div>
+
+      <div class="services__grid">
+        <!-- Construção -->
+        <article class="service-card reveal">
+          <div class="service-card__media" style="background-image:url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80')"></div>
+          <div class="service-card__body">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/><path d="M9 18v.01"/></svg>
+            </div>
+            <h3 class="service-card__title">Construção</h3>
+            <p class="service-card__text">
+              Construção civil de raiz: moradias, ampliações e estruturas.
+              Fundações, alvenaria, betão e acabamentos com rigor técnico.
+            </p>
+            <ul class="service-card__list">
+              <li>Obras novas e ampliações</li>
+              <li>Estruturas e alvenarias</li>
+              <li>Acabamentos chave-na-mão</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Remodelação -->
+        <article class="service-card reveal" style="--delay:.1s">
+          <div class="service-card__media" style="background-image:url('https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=1200&q=80')"></div>
+          <div class="service-card__body">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3 class="service-card__title">Remodelação</h3>
+            <p class="service-card__text">
+              Renovamos casas, cozinhas e casas de banho. Transformamos espaços
+              antigos em ambientes modernos, funcionais e valorizados.
+            </p>
+            <ul class="service-card__list">
+              <li>Cozinhas e casas de banho</li>
+              <li>Pavimentos e revestimentos</li>
+              <li>Pintura e isolamentos</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Canalização -->
+        <article class="service-card reveal" style="--delay:.2s">
+          <div class="service-card__media" style="background-image:url('https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80')"></div>
+          <div class="service-card__body">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7z"/></svg>
+            </div>
+            <h3 class="service-card__title">Canalização</h3>
+            <p class="service-card__text">
+              Redes de água e esgoto, deteção e reparação de fugas, instalação
+              de loiças sanitárias e manutenção. Serviço rápido e fiável.
+            </p>
+            <ul class="service-card__list">
+              <li>Instalação de redes de água</li>
+              <li>Deteção e reparação de fugas</li>
+              <li>Loiças e equipamentos sanitários</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section class="section about" id="sobre">
+    <div class="container about__grid">
+      <div class="about__media reveal">
+        <div class="about__img about__img--main" style="background-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80')"></div>
+        <div class="about__img about__img--sub" style="background-image:url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="about__badge">
+          <span class="about__badge-num">12+</span>
+          <span class="about__badge-text">anos a<br/>construir confiança</span>
+        </div>
+      </div>
+
+      <div class="about__content reveal">
+        <span class="section__tag">SOBRE A ELIAS</span>
+        <h2 class="section__title">Mais do que obras, construímos relações de confiança</h2>
+        <p>
+          Somos uma equipa dedicada à construção, remodelação e canalização.
+          Trabalhamos com transparência, materiais de qualidade e atenção ao detalhe
+          em cada etapa — para entregar resultados que duram.
+        </p>
+        <ul class="about__features">
+          <li><span class="check">✓</span> Acompanhamento próximo do início ao fim</li>
+          <li><span class="check">✓</span> Orçamentos claros e sem surpresas</li>
+          <li><span class="check">✓</span> Cumprimento rigoroso dos prazos</li>
+          <li><span class="check">✓</span> Garantia e assistência pós-obra</li>
+        </ul>
+        <a href="#contacto" class="btn btn--primary">Falar connosco</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJETOS / GALERIA ===== -->
+  <section class="section projects" id="projetos">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__tag">PORTFÓLIO</span>
+        <h2 class="section__title">Alguns dos nossos trabalhos</h2>
+        <p class="section__lead">Resultados que falam por si.</p>
+      </div>
+
+      <div class="gallery">
+        <a class="gallery__item gallery__item--tall reveal" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80')">
+          <span class="gallery__cap"><strong>Moradia</strong>Construção de raiz</span>
+        </a>
+        <a class="gallery__item reveal" style="background-image:url('https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?auto=format&fit=crop&w=900&q=80')">
+          <span class="gallery__cap"><strong>Cozinha</strong>Remodelação completa</span>
+        </a>
+        <a class="gallery__item reveal" style="background-image:url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=80')">
+          <span class="gallery__cap"><strong>Casa de banho</strong>Renovação total</span>
+        </a>
+        <a class="gallery__item gallery__item--wide reveal" style="background-image:url('https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=1200&q=80')">
+          <span class="gallery__cap"><strong>Canalização</strong>Instalação de redes</span>
+        </a>
+        <a class="gallery__item reveal" style="background-image:url('https://images.unsplash.com/photo-1599619585752-c3edb42a414c?auto=format&fit=crop&w=900&q=80')">
+          <span class="gallery__cap"><strong>Pintura</strong>Acabamentos interiores</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DESTAQUE MARCA ELIAS ===== -->
+  <section class="brandhl">
+    <div class="brandhl__bg"></div>
+    <div class="container brandhl__inner reveal">
+      <div class="brandhl__logo">
+        <img src="assets/logo-mark.png" alt="Elias — Construção, Remodelação e Canalização" />
+      </div>
+      <div class="brandhl__text">
+        <span class="section__tag section__tag--light">A NOSSA MARCA</span>
+        <h2>Elias <span class="grad-text">Construção</span></h2>
+        <p class="brandhl__slogan">"Construímos soluções, realizamos sonhos."</p>
+        <p class="brandhl__desc">Uma só equipa para toda a sua obra — da estrutura ao último acabamento, com o rigor e a confiança que a sua casa merece.</p>
+        <div class="brandhl__pills">
+          <span>Construção</span>
+          <span>Remodelação</span>
+          <span>Canalização</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESSO ===== -->
+  <section class="section process" id="processo">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__tag">COMO TRABALHAMOS</span>
+        <h2 class="section__title">Um processo simples e transparente</h2>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step__num">01</div>
+          <h3>Contacto</h3>
+          <p>Fala connosco e conte-nos a sua ideia ou problema. Ouvimos com atenção.</p>
+        </div>
+        <div class="step reveal" style="--delay:.1s">
+          <div class="step__num">02</div>
+          <h3>Visita & Orçamento</h3>
+          <p>Avaliamos o local e apresentamos um orçamento claro, gratuito e sem compromisso.</p>
+        </div>
+        <div class="step reveal" style="--delay:.2s">
+          <div class="step__num">03</div>
+          <h3>Execução</h3>
+          <p>Mãos à obra com equipa qualificada, materiais de qualidade e prazos cumpridos.</p>
+        </div>
+        <div class="step reveal" style="--delay:.3s">
+          <div class="step__num">04</div>
+          <h3>Entrega</h3>
+          <p>Entregamos o trabalho concluído com garantia e assistência pós-obra.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PARCERIA HIDROCLEAN ===== -->
+  <section class="partner">
+    <div class="container partner__inner reveal">
+      <div class="partner__text">
+        <span class="section__tag section__tag--light">PARCEIRO OFICIAL</span>
+        <h2>Em parceria com a <span class="grad-text">HidroClean</span></h2>
+        <p>
+          Unimos forças com a HidroClean para oferecer soluções ainda mais completas
+          em canalização, tratamento e gestão de água. Mais qualidade, mais confiança.
+        </p>
+        <a href="https://www.hidroclean.pt" target="_blank" rel="noopener" class="btn btn--ghost partner__cta">Visitar HidroClean ↗</a>
+      </div>
+      <a href="https://www.hidroclean.pt" target="_blank" rel="noopener" class="partner__badge" aria-label="Visitar o site da HidroClean">
+        <img src="assets/hidroclean-logo.png" alt="HidroClean — Canalizações" class="partner__logo" />
+        <small>www.hidroclean.pt ↗</small>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== CTA / CONTACTO ===== -->
+  <section class="section contact" id="contacto">
+    <div class="container contact__grid">
+      <div class="contact__info reveal">
+        <span class="section__tag">FALE CONNOSCO</span>
+        <h2 class="section__title">Peça já o seu orçamento gratuito</h2>
+        <p>Diga-nos o que precisa. Respondemos rapidamente e sem compromisso.</p>
+
+        <ul class="contact__list">
+          <li>
+            <span class="contact__ico">📞</span>
+            <div><small>Telefone</small><a href="tel:+351925284037">+351 925 284 037</a></div>
+          </li>
+          <li>
+            <span class="contact__ico">💬</span>
+            <div><small>WhatsApp</small><a href="https://wa.me/351925284037" target="_blank" rel="noopener">+351 925 284 037</a></div>
+          </li>
+          <li>
+            <span class="contact__ico">📍</span>
+            <div><small>Área de atuação</small><span>Portugal</span></div>
+          </li>
+        </ul>
+
+        <a href="https://wa.me/351925284037" class="btn btn--whatsapp" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 0 1 8.413 3.488 11.824 11.824 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.51 5.26l-.999 3.648 3.978-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413z"/></svg>
+          Falar no WhatsApp
+        </a>
+      </div>
+
+      <form class="contact__form reveal" id="contactForm" novalidate>
+        <div class="field">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" placeholder="O seu nome" required />
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="9XX XXX XXX" required />
+          </div>
+          <div class="field">
+            <label for="servico">Serviço</label>
+            <select id="servico" name="servico">
+              <option value="Construção">Construção</option>
+              <option value="Remodelação">Remodelação</option>
+              <option value="Canalização">Canalização</option>
+              <option value="Outro">Outro</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Descreva o que precisa..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--block">Enviar Pedido</button>
+        <p class="form__note" id="formNote" hidden>✓ Obrigado! Abrimos o WhatsApp para enviar o seu pedido.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo-mark.png" alt="Elias Construção" class="footer__logo" onerror="this.style.display='none'" />
+        <p>Construímos soluções, realizamos sonhos.</p>
+      </div>
+      <nav class="footer__nav">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="footer__partner">
+        <small>Parceiro oficial</small>
+        <a href="https://www.hidroclean.pt" target="_blank" rel="noopener" class="footer__partner-link" aria-label="Visitar HidroClean">
+          <img src="assets/hidroclean-logo.png" alt="HidroClean" />
+        </a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <span>© <span id="year"></span> Elias — Construção · Remodelação · Canalização. Todos os direitos reservados.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a href="https://wa.me/351925284037" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 0 1 8.413 3.488 11.824 11.824 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.51 5.26l-.999 3.648 3.978-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
